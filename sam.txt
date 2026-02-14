@@ -1,4 +1,14 @@
-m1
-m2
-d1
-m3
+1. apt update
+2. install java: apt install openjdk-17-jre-headless
+3. download Jenkins for ubuntu-->Long Term Support release-->
+           sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc \
+           https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
+           echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]" \
+           https://pkg.jenkins.io/debian-stable binary/ | sudo tee \
+           /etc/apt/sources.list.d/jenkins.list > /dev/null
+           sudo apt update
+           sudo apt install Jenkins
+4. systemctl status nginx
+5. sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+6. enter the generated password into browser
+7. Install jenkins-->Enter credentials-->save and continue-->save and finish
